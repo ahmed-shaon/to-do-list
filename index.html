@@ -8,8 +8,22 @@
 </head>
 <body>
     <div class="container">
-        <div class="card"></div>
+        <div class="card">
+            <div class="header">
+                <h1>To-do List</h1>
+                <img src="/images/icon.png" alt="icon" />
+            </div>
+
+            <div class="row">
+                <input id="input-box" type="text" placeholder="Add a new task">
+                <button onclick="addTask()">Add</button>
+            </div>
+
+            <ul id="task-list">
+                <!-- Task items will be added here dynamically -->
+            </ul>
+        </div>
     </div>
-    
+    <script src="script.js"></script>    
 </body>
 </html>
